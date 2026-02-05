@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+
+# Production builds
+.next/
+dist/
+out/
+
+# Environment variables
+.env*
+!.env.example
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Temporary folders
+tmp/
+temp/
+
+# Next.js
+.next/
+.cache/
+
+# Build outputs
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Reports
+report/
+
+# Backend temp files
+backend/node_modules/
+backend/.next/
+backend/logs/
+backend/npm-debug.log*
+backend/yarn-debug.log*
+backend/yarn-error.log*

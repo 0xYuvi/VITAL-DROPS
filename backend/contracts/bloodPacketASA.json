@@ -1,0 +1,14 @@
+{
+  "asset_name": "BloodPacket",
+  "unit_name": "BP",
+  "total": 1000000,
+  "decimals": 0,
+  "default_frozen": false,
+  "url": "https://vitaldrops.com",
+  "metadata_hash": "",
+  "manager": "",
+  "reserve": "",
+  "freeze": "",
+  "clawback": "",
+  "note": "Blood Packet Tracking Token for Vital Drops"
+}
