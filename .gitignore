@@ -1,10 +1,13 @@
 # Dependencies
 node_modules/
+backend/node_modules/
 
 # Production builds
 .next/
 dist/
 out/
+backend/dist/
+backend/build/
 
 # Environment variables
 .env*
@@ -17,6 +20,8 @@ Thumbs.db
 # Logs
 logs/
 *.log
+backend/logs/
+backend/*.log
 
 # Runtime data
 pids/
@@ -25,6 +30,7 @@ pids/
 
 # Coverage directory used by tools like istanbul
 coverage/
+backend/coverage/
 
 # Temporary folders
 tmp/
@@ -33,21 +39,55 @@ temp/
 # Next.js
 .next/
 .cache/
-
-# Build outputs
 build/
 
 # IDE
 .vscode/
 .idea/
 
-# Reports
-report/
+# Test files (exclude test files)
+*.test.js
+*.spec.js
+test/
+tests/
+backend/test/
+backend/tests/
+__tests__/
 
-# Backend temp files
-backend/node_modules/
-backend/.next/
-backend/logs/
+# Unnecessary documentation and reports (be specific about what to exclude)
+report/
+*.pdf
+*.txt
+*.docx
+*.csv
+*.xlsx
+*.xls
+analysis/
+analytics/
+Vital_Drops_* # Various project documents
+Community_* # Community-related documents
+ACKNOWLEDGEMENT_*.pdf
+ACKNOWLEDGEMENT_*.txt
+contents-*.txt
+contents-*.pdf
+
+# Backup and temporary files
+*~
+*.bak
+*.swp
+*.tmp
+*.lock
+
+# Python files that aren't essential (except in specific directories)
+*.py
+!backend/**/*.py  # Keep Python files in backend directory
+!Vital_Drops_Analytics_Graphs.py  # Keep this specific file if needed for backend
+!WSAN_Performance_Analysis_Graphs.py
+
+# Backend specific
 backend/npm-debug.log*
 backend/yarn-debug.log*
 backend/yarn-error.log*
+backend/pnpm-debug.log*
+backend/.next/
+backend/out/

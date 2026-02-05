@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "next lint",
     "dev:backend": "cd backend && npm run dev",
-    "start:backend": "cd backend && npm start"
+    "start:backend": "cd backend && npm start",
+    "dev:full": "concurrently \"npm run dev\" \"npm run dev:backend\""
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.1",
@@ -69,7 +70,8 @@
     "tailwindcss-animate": "^1.0.7",
     "three": "latest",
     "vaul": "^0.9.6",
-    "zod": "^3.24.1"
+    "zod": "^3.24.1",
+    "concurrently": "^8.2.0"
   },
   "devDependencies": {
     "@types/node": "^22",
