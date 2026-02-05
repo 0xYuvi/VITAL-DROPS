@@ -35,10 +35,6 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { useToast } from "@/contexts/toast-context";
 import { redirect } from 'next/navigation'
 
-export default function HospitalDashboardRedirect() {
-  redirect('/dashboard/hospital')
-}
-
 export default function HospitalDashboard() {
   const [isSidebarExpanded, setIsSidebarExpanded] = useState(false);
   const { success, error, warning } = useToast();
